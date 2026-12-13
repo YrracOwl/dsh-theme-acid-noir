@@ -1,5 +1,7 @@
 # Acid Noir — DSH Web Theme Plugin
 
+**0.4.8 · DSH 0.3.0-rc.1** — Selecting System, Light or Dark now releases the custom theme across UI languages. 切换至内置外观后，自定义主题不再抢回设置。
+
 ## English
 
 Acid Noir is a selectable, usability-first cyber-editorial theme bundle for DeepSeek Harness Web. It provides dark productivity themes, official Settings integration, reversible lifecycle effects, and a DSH 0.1.2-compatible Client Store path with a legacy runtime fallback. It never patches Harness files or forces a theme on installation.
